@@ -67,6 +67,7 @@ Requerimientos de Usuario
 ●	Devolver identificación: El asistente devolverá la identificación del docente
 ●	Estadísticas /reportes: El administrador será el único que podrá generar las estadísticas y reportes en la aplicación.
 ●	Agregar al inventario: El administrador podrá agregar nuevos equipos / accesorios a la base.
+
 Cronograma de actividades
 1.1	Dirección de proyecto	8 days	Tue 6/4/20	Tue 6/18/20
 1.1.1	Reuniones	2 days	Tue 6/4/20	Sat 6/8/20
@@ -77,11 +78,7 @@ Cronograma de actividades
 1.2.2	Reunión	2 days	Mon 6/24/20	Thu 6/27/20
 1.2.3	Requerimientos usuarios	3 days	Thu 6/27/20	Tue 7/3/20
 1.2.4	Reunión	1 day	Tue 7/3/20	Thu 7/5/20
-Conclusiones
-Esta Unidad de Aprendizaje nos ha enseñado la importancia de la organización y estructuración de un proyecto, hemos aprendido a realizar los pasos necesarios que deben seguir la creación de un proyecto, así como una planeación y diseño de estas, una planeación de actividades, requisitos funcionales del programa y del usuario, así como también realizar pruebas para que el proyecto se lleve a cabo como el cliente quiere, es de gran importancia llevar a cabo estos pasos ya que nos servirá en nuestra vida profesional cuando decidamos crear un software que la sociedad demande, haciéndolo accesible y sencillo para ellos.
-
 1.2.5	Fin de etapa de requerimientos	0 days	Thu 7/5/20	Thu 7/5/20
-
 1.3	Diseño de Sistema	8 days	Thu 7/5/20	Thu 7/19/20
 1.3.1	Análisis de herramientas de desarrollo	2 days	Thu 7/5/20	Mon 7/9/20
 1.3.2	Arquitectura de Base de datos (Diagrama)	5 days	Mon 7/9/20	Tue 7/17/20
@@ -94,7 +91,6 @@ Esta Unidad de Aprendizaje nos ha enseñado la importancia de la organización y
 1.4.2	Implementación de interfaz (Comunicación entre elementos)	8 days	Thu 8/2/20	Thu 8/16/20
 1.4.3	Implementación de interfaz con periférico	7 days	Thu 8/16/20	Tue 8/28/20
 1.4.4	Implementación de estadísticas	7 days	Thu 8/2/20	Tue 8/14/20
-
 1.4.5	Implementación de interfaz de Usuario	7 days	Tue 8/28/20	Mon 9/11/20
 1.4.6	Validación con el cliente	5 days	Mon 9/11/20	Tue 9/19/20
 1.4.7	Fin de desarrollo de software	0 days	Tue 9/19/20	Tue 9/19/20
@@ -106,8 +102,9 @@ Esta Unidad de Aprendizaje nos ha enseñado la importancia de la organización y
 1.6.2	Manual de instalación	6 days	Mon 10/1/20	Thu 10/11/20
 1.6.3	Fin de documentación	0 days	Thu 10/11/20	Thu 10/11/20
 1.7	Entregables finales	2 days	Thu 10/11/20	Mon 10/15/20
-
 1.7.1	Software	2 days	Thu 10/11/20	Mon 10/15/20
 1.7.2	Respaldo	2 days	Thu 10/11/20	Mon 10/15/20
 1.7.3	Fin de entregables	0 days	Mon 10/15/20	Mon 10/15/20
 
+Conclusiones
+Esta Unidad de Aprendizaje nos ha enseñado la importancia de la organización y estructuración de un proyecto, hemos aprendido a realizar los pasos necesarios que deben seguir la creación de un proyecto, así como una planeación y diseño de estas, una planeación de actividades, requisitos funcionales del programa y del usuario, así como también realizar pruebas para que el proyecto se lleve a cabo como el cliente quiere, es de gran importancia llevar a cabo estos pasos ya que nos servirá en nuestra vida profesional cuando decidamos crear un software que la sociedad demande, haciéndolo accesible y sencillo para ellos.
